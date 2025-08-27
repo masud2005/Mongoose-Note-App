@@ -1,0 +1,28 @@
+{
+  "name": "advanced-node-app",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "dev": "node init && ts-node-dev --respawn --transpile-only src/server.ts",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "bcryptjs": "^3.0.2",
+    "dotenv": "^8.2.0",
+    "express": "^5.1.0",
+    "mongoose": "^8.17.2",
+    "node-fetch": "^3.3.2",
+    "validator": "^13.15.15",
+    "zod": "^4.1.1"
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.3",
+    "@types/validator": "^13.15.2",
+    "ts-node-dev": "^2.0.0",
+    "typescript": "^5.9.2"
+  }
+}
